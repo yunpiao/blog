@@ -1,12 +1,7 @@
 {{ define "main" }}
 <div class="content-list">
     <h1>{{ .Title }}</h1>
-    {{ $allPosts := where .Pages "Type" "post" }}
-    {{ $allPosts = $allPosts.ByDate.Reverse }}
-    {{ $pinnedPosts := where $allPosts "Params.isTop" true }}
-    {{ $normalPosts := where $allPosts "Params.isTop" "!=" true }}
-    {{ $orderedPosts := $pinnedPosts | append $normalPosts }}
-    {{ $paginator := .Paginate $orderedPosts 30 }}
+    {{ $paginator := partial "archive-pager.html" . }}
     {{ $pages := $paginator.Pages }}
     {{ $pinnedOnPage := slice }}
     {{ $archivePages := $pages }}

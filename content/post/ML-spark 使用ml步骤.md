@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20191012103946
+slug: "20191012103946-spark-ml"
 ---
 
 > 使用大数据工具进行数据预测

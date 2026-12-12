@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20191012103946
+slug: "20191012103946-gradient-descent"
 ---
 
 # 梯度下降代码线性回归为例

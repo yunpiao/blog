@@ -2,6 +2,11 @@
 <div class="post-container">
     <div class="post-content">
         <h1 class="post-title">{{ .Title }}</h1>
+        <nav aria-label="按主题浏览">
+            {{ range slice "/tags/" "/categories/" "/series/" }}
+                {{ with site.GetPage . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+            {{ end }}
+        </nav>
         <div class="tags-cloud">
             {{ range .Data.Terms.ByCount }}
                 {{ $fontSize := add 14 (mul 2 .Count) }} <!-- 根据数量调整字体大小 -->

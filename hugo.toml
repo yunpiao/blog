@@ -67,7 +67,6 @@ ReadMore = "阅读全文"
 
 env = "production" # for Google Analytics and DISQUS.
 favicon = "img/favicon-32x32.png" 
-fuse = true # for searchbox. "JSON" must added to output contents. See [outputs].
 math = true # for introducing $KaTeX$
 useChineseFonts = true 
 postDateFormat = "2006-1-2"
@@ -151,11 +150,11 @@ zhihu = "http://example.com/"
   priority = 0.5
 
 [outputs]
-  home = ["HTML", "Atom", "JSON", "SITEMAP"]
+  home = ["HTML", "Atom"]
   page = ["HTML"]
-  section = ["HTML", "RSS", "SITEMAP"]
-  taxonomy = ["HTML", "SITEMAP"]
-  term = ["HTML", "SITEMAP"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [outputFormats.Atom]
   mediatype = "application/rss"

@@ -19,14 +19,20 @@ categories:
 
 ---
 
-## <a id="prereq"></a>前置条件 🔧  
+{{< anchor "a-idprereqa前置条件-" >}}
+{{< anchor "prereq" >}}
+
+## 前置条件 🔧
 ✅ 已安装 Docker Desktop（含 Kubernetes 插件）  
 ✅ 安装 `kubectl` 命令行工具  
 👉 推荐：Windows 用户安装 WSL2，Mac 用户启用 Rosetta 兼容模式  
 
 ---
 
-## <a id="tutorial"></a>Step-by-Step 教程 🚀  
+{{< anchor "a-idtutorialastep-by-step-教程-" >}}
+{{< anchor "tutorial" >}}
+
+## Step-by-Step 教程 🚀
 
 ### Step 1: 启动本地集群  
 ```bash  
@@ -73,7 +79,10 @@ kubectl autoscale deployment nginx-deployment --cpu-percent=50 --min=1 --max=10
 
 ---
 
-## <a id="troubleshoot"></a>常见错误排查 ❌  
+{{< anchor "a-idtroubleshoota常见错误排查-" >}}
+{{< anchor "troubleshoot" >}}
+
+## 常见错误排查 ❌
 
 | 错误信息 | 原因 | 解决方案 |  
 |---------|------|----------|  
@@ -82,7 +91,10 @@ kubectl autoscale deployment nginx-deployment --cpu-percent=50 --min=1 --max=10
 
 ---
 
-## <a id="next"></a>下一步学习建议 📚  
+{{< anchor "a-idnexta下一步学习建议-" >}}
+{{< anchor "next" >}}
+
+## 下一步学习建议 📚
 - **实战项目**：尝试用 Helm Chart 部署 WordPress（附[官方文档链接](https://helm.sh/docs/)）  
 - **深入原理**：阅读《Kubernetes 设计模式》
 
@@ -101,7 +113,7 @@ kubectl autoscale deployment nginx-deployment --cpu-percent=50 --min=1 --max=10
 | **安全性**              | ❌ 基础隔离：依赖 Docker 安全策略，缺乏细粒度权限控制（RBAC）                      | ✅ 高级安全：支持命名空间隔离、RBAC、Network Policies、Secret 加密                     |
 | **维护与调试**          | ✅ 快速迭代：修改 `docker-compose.yml` 后重启服务即可                              | ❌ 复杂调试：需熟悉 `kubectl logs/describe/exec` 及监控工具（Prometheus/Grafana）       |
 | **社区与生态**          | ✅ 成熟稳定：Docker 生态广泛，文档丰富，插件众多（如 Portainer 管理界面）           | ✅ 活跃生态：CNCF 主导，Helm Charts、Operator Framework、Service Mesh（Istio/Linkerd）等 |
-| **典型命令对比**        | ```bash<br>docker-compose up -d<br>docker-compose down<br>```                     | ```bash<br>kubectl apply -f deployment.yaml<br>kubectl get pods,services,deployments<br>``` |
+| **典型命令对比**        | `docker-compose up -d`{{< br >}}`docker-compose down`                     | `kubectl apply -f deployment.yaml`{{< br >}}`kubectl get pods,services,deployments` |
 | **适用团队规模**        | 小型团队/个人开发者：敏捷开发、快速验证                                           | 中大型企业/云原生团队：高可用、弹性扩展需求                                          |
 
 ---

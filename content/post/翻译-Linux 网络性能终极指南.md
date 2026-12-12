@@ -5,7 +5,7 @@ tags:
 date: 2025-01-06T14:25:44+08:00
 draft: true
 toc: true
-slug: 20250106142544
+slug: "20250106142544-linux-network-performance"
 categories:
   - Infra/Ops
 ---

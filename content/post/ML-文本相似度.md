@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20191012103946
+slug: "20191012103946-text-similarity"
 ---
 >  局部敏感哈希(LSH)
 

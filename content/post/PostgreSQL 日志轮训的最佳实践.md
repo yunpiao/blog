@@ -1,7 +1,7 @@
 ---
 title: PostgreSQL 日志轮训的最佳实践
 tags:
-  - "#运维经验"
+  - "运维经验"
 date: 2025-05-15T17:39:13+08:00
 draft: false
 toc: true

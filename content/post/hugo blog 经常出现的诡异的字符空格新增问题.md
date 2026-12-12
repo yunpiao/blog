@@ -32,5 +32,5 @@ hugo 主题相关问题
 google 后看到, 大部分前端是引入的 `pangu.min.js` 进行的自动化, 所以解决办法也很简单
 
 1. ctrl + f  pangu.min.js
-2. 找到主题中的 <script type="text/javascript" src="/pangu.min.js"></script>, 直接删除
+2. 找到主题中的 `<script type="text/javascript" src="/pangu.min.js"></script>`, 直接删除
 3. 世界清净

@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20200401103946
+slug: "20200401103946-hdp-ml"
 ---
 >拖拽式机器学习框架
 

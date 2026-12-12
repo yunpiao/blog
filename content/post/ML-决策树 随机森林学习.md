@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20191012103946
+slug: "20191012103946-random-forest"
 ---
 ![image](http://upload-images.jianshu.io/upload_images/10970403-b5e84597340b867b?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 ## 连续值处理 

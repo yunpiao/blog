@@ -7,7 +7,7 @@ tags:
 categories:
   - Data/ML
 toc: true
-slug: 20191012103946
+slug: "20191012103946-knn"
 ---
 #1.KNN介绍
 #1.KNN介绍

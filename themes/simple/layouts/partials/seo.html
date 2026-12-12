@@ -1,0 +1,47 @@
+{{- $url := .Permalink -}}
+{{- $title := .Title -}}
+{{- $suffix := "" -}}
+{{- if in (slice "section" "term") .Kind -}}
+    {{- $pager := partial "archive-pager.html" . -}}
+    {{- if gt $pager.PageNumber 1 -}}
+        {{- $url = $pager.URL | absURL -}}
+        {{- $suffix = printf " · 第 %d 页" $pager.PageNumber -}}
+    {{- end -}}
+{{- end -}}
+{{- $desc := .Description -}}
+{{- $article := and .IsPage (eq .Type "post") -}}
+{{- if .IsHome -}}
+    {{- $title = site.Title -}}
+    {{- $desc = "关于 Go、Kubernetes、网络与后端工程的技术博客，记录故障排查过程、项目复盘和学习笔记。" -}}
+{{- else -}}
+    {{- if not $desc -}}
+        {{- if $article -}}
+            {{- $desc = printf "《%s》" .Title -}}
+            {{- with .Params.tags -}}
+                {{- $desc = printf "%s，相关主题有%s。" $desc (delimit . "、") -}}
+            {{- end -}}
+        {{- else if eq .RelPermalink "/about/" -}}
+            {{- $desc = "关于这个博客的作者、技术兴趣与写作方向。" -}}
+        {{- else if eq .RelPermalink "/gestbook/" -}}
+            {{- $desc = "博客留言板，欢迎交流文章中的问题和建议。" -}}
+        {{- else if eq .RelPermalink "/friend/" -}}
+            {{- $desc = "友情链接，浏览其他作者的博客和技术笔记。" -}}
+        {{- else if .IsSection -}}
+            {{- $desc = "按年、月浏览博客文章，查看工程实践、排障记录和学习笔记。" -}}
+        {{- else -}}
+            {{- $desc = printf "浏览「%s」相关的博客文章和技术笔记。" .Title -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $title = printf "%s%s - %s" $title $suffix site.Title -}}
+{{- end -}}
+{{- $desc = printf "%s%s" (default .Title $desc) $suffix -}}
+<title>{{ $title }}</title>
+    <meta name="description" content="{{ $desc }}">
+    <link rel="canonical" href="{{ $url }}">
+    <meta property="og:url" content="{{ $url }}">
+    <meta property="og:type" content="{{ if $article }}article{{ else }}website{{ end }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    {{- if .Draft }}
+    <meta name="robots" content="noindex,nofollow">
+    {{- end }}

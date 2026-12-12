@@ -1,3 +1,9 @@
+---
+title: "ADR 2026-03-11: Blog Front Matter Taxonomy Cleanup"
+date: 2026-03-11
+description: "记录博客历史文章的元数据整理规则，包括如何补齐缺失的 slug、统一分类、清理占位摘要和重复的摘要分隔符。"
+---
+
 # ADR 2026-03-11: Blog Front Matter Taxonomy Cleanup
 
 ## Status

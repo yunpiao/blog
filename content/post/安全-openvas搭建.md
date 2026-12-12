@@ -3,7 +3,7 @@ title: 安全-openvas搭建
 date: 2019-04-12T10:39:46+08:00
 draft: false
 toc: true
-slug: 20190412103946
+slug: "20190412103946-openvas"
 ---
 
 <!--more-->
@@ -13,7 +13,7 @@ Nessus是其中一个最流行的和有强力的漏洞扫描器,尤其是对UNIX
 
 在Nessus的基础上发展了一个免费开源的分支，OpenVAS 用于管理目标系统的漏洞的同时也可以进行攻击渗透。
 # 2、 整体结构
-![整体架构][1]
+（整体架构原图暂缺）
 
 ##  采用S/C模式
 ## Server 层（分为三部分）
@@ -60,7 +60,7 @@ http://gitlab.buptnsrc.com/16new/openvas/blob/master/README.md
 
 # 5、漏洞数据（feed）
 
-![同步数据][2]
+（同步数据原图暂缺）
 ## 数据来源
 ### NTVs 数据
 
@@ -177,7 +177,7 @@ http://www.openvas.org/openvas-nvt-feed-current.tar.bz2
 
 ## 漏洞扫描结果示例（Apache 默认文件漏洞）
 
-![检测结果][5]
+（检测结果原图暂缺）
 
 # 7、结果导出
 ### 结果可以多种形式导出
