@@ -67,10 +67,10 @@
         {{ end }}
         <span class="page-numbers">
             {{ range $paginator.Pagers }}
-            {{ if eq . $paginator.PageNumber }}
-            <span class="current">{{ . }}</span>
+            {{ if eq .PageNumber $paginator.PageNumber }}
+            <span class="current">{{ .PageNumber }}</span>
             {{ else }}
-            <a href="{{ .URL }}">{{ . }}</a>
+            <a href="{{ .URL }}">{{ .PageNumber }}</a>
             {{ end }}
             {{ end }}
         </span>

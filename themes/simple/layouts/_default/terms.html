@@ -3,8 +3,9 @@
     <div class="post-content">
         <h1 class="post-title">{{ .Title }}</h1>
         <nav aria-label="按主题浏览">
+            {{- $current := .RelPermalink -}}
             {{ range slice "/tags/" "/categories/" "/series/" }}
-                {{ with site.GetPage . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+                {{ with site.GetPage . }}<a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current }} aria-current="page"{{ end }}>{{ .Title }}</a>{{ end }}
             {{ end }}
         </nav>
         <div class="tags-cloud">
