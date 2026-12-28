@@ -10,7 +10,9 @@
         </div>
         {{ .Content }}
         
+        {{ if ne .Params.comments false }}
         {{ partial "comments.html" . }}
+        {{ end }}
     </article>
     
     {{ if and (eq .Type "post") (.TableOfContents) }}
